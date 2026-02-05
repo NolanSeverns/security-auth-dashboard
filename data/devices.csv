@@ -1,0 +1,6 @@
+device_id,user_id,device_type,os
+D-001,101,laptop,Windows
+D-002,102,laptop,Windows
+D-003,103,desktop,Windows
+D-004,104,laptop,macOS
+D-005,105,phone,iOS

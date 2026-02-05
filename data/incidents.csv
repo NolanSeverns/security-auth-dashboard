@@ -1,0 +1,4 @@
+incident_id,user_id,incident_time,incident_type,severity
+1,101,2026-02-01 08:04:00,multiple_failed_logins,medium
+2,103,2026-02-02 10:23:00,multiple_failed_logins,high
+3,105,2026-02-03 15:05:00,suspicious_location,high
